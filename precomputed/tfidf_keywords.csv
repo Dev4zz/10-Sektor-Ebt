@@ -1,0 +1,201 @@
+sektor,rank,keyword,tfidf_score
+Bahan Bakar Nabati,1,indonesia,0.02645
+Bahan Bakar Nabati,2,biodiesel,0.02156
+Bahan Bakar Nabati,3,sawit,0.02045
+Bahan Bakar Nabati,4,energi,0.01994
+Bahan Bakar Nabati,5,harga,0.01779
+Bahan Bakar Nabati,6,minyak,0.017
+Bahan Bakar Nabati,7,bahan,0.01661
+Bahan Bakar Nabati,8,bbm,0.01569
+Bahan Bakar Nabati,9,bakar,0.01476
+Bahan Bakar Nabati,10,solar,0.01448
+Bahan Bakar Nabati,11,bahan bakar,0.01431
+Bahan Bakar Nabati,12,program,0.01269
+Bahan Bakar Nabati,13,pemerintah,0.01266
+Bahan Bakar Nabati,14,ya,0.01218
+Bahan Bakar Nabati,15,prabowo,0.01142
+Bahan Bakar Nabati,16,negara,0.0111
+Bahan Bakar Nabati,17,mbg,0.01029
+Bahan Bakar Nabati,18,mandatori,0.00992
+Bahan Bakar Nabati,19,impor,0.00968
+Bahan Bakar Nabati,20,semoga,0.00954
+Biogas,1,ya,0.02672
+Biogas,2,gas,0.02604
+Biogas,3,biogas,0.02265
+Biogas,4,limbah,0.0199
+Biogas,5,hai,0.01936
+Biogas,6,energi,0.01773
+Biogas,7,mantap,0.01289
+Biogas,8,plts,0.01247
+Biogas,9,keren,0.01245
+Biogas,10,me,0.01215
+Biogas,11,listrik,0.01161
+Biogas,12,pakai,0.01058
+Biogas,13,indonesia,0.01049
+Biogas,14,bikin,0.01007
+Biogas,15,sawit,0.00988
+Biogas,16,sapi,0.00979
+Biogas,17,kerja,0.00943
+Biogas,18,kya,0.00883
+Biogas,19,gimana,0.00881
+Biogas,20,rumah,0.00868
+Biomassa,1,energi,0.03345
+Biomassa,2,biomassa,0.03133
+Biomassa,3,indonesia,0.02717
+Biomassa,4,ya,0.0205
+Biomassa,5,pln,0.01976
+Biomassa,6,sawit,0.01936
+Biomassa,7,bahan,0.0153
+Biomassa,8,limbah,0.01332
+Biomassa,9,bioenergi,0.01223
+Biomassa,10,epi,0.01118
+Biomassa,11,pln epi,0.01116
+Biomassa,12,juta,0.01088
+Biomassa,13,nasional,0.01086
+Biomassa,14,inovasi,0.01079
+Biomassa,15,pengembangan,0.01055
+Biomassa,16,kayu,0.01044
+Biomassa,17,negara,0.0101
+Biomassa,18,industri,0.01008
+Biomassa,19,sampah,0.01003
+Biomassa,20,mesin,0.00921
+Energi Air,1,listrik,0.02494
+Energi Air,2,air,0.02232
+Energi Air,3,indonesia,0.02213
+Energi Air,4,ya,0.01837
+Energi Air,5,negara,0.0158
+Energi Air,6,plta,0.01573
+Energi Air,7,energi,0.01555
+Energi Air,8,proyek,0.01152
+Energi Air,9,tenaga,0.01045
+Energi Air,10,konoha,0.01025
+Energi Air,11,pln,0.00992
+Energi Air,12,pemerintah,0.00975
+Energi Air,13,pembangkit,0.00973
+Energi Air,14,pajak,0.00943
+Energi Air,15,orang,0.00882
+Energi Air,16,china,0.00856
+Energi Air,17,singapura,0.00811
+Energi Air,18,pembangkit listrik,0.00805
+Energi Air,19,hati,0.00793
+Energi Air,20,bendungan,0.00774
+Energi Bayu,1,indonesia,0.02941
+Energi Bayu,2,angin,0.02447
+Energi Bayu,3,listrik,0.01902
+Energi Bayu,4,pln,0.01621
+Energi Bayu,5,energi,0.01507
+Energi Bayu,6,ya,0.01486
+Energi Bayu,7,negara,0.01454
+Energi Bayu,8,china,0.01393
+Energi Bayu,9,cina,0.01204
+Energi Bayu,10,tenaga,0.01087
+Energi Bayu,11,bupati,0.01079
+Energi Bayu,12,korupsi,0.01035
+Energi Bayu,13,turbin,0.01028
+Energi Bayu,14,konoha,0.0096
+Energi Bayu,15,sidrap,0.00922
+Energi Bayu,16,beli,0.00909
+Energi Bayu,17,proyek,0.00853
+Energi Bayu,18,bikin,0.00845
+Energi Bayu,19,bangkrut,0.00839
+Energi Bayu,20,rugi,0.00831
+Energi Laut,1,laut,0.02584
+Energi Laut,2,indonesia,0.02239
+Energi Laut,3,selat,0.01857
+Energi Laut,4,energi,0.01787
+Energi Laut,5,ya,0.01627
+Energi Laut,6,negara,0.01598
+Energi Laut,7,iran,0.01405
+Energi Laut,8,jalan,0.01383
+Energi Laut,9,kapal,0.01319
+Energi Laut,10,presiden,0.01248
+Energi Laut,11,prabowo,0.0114
+Energi Laut,12,rakyat,0.00998
+Energi Laut,13,jepang,0.00991
+Energi Laut,14,air,0.00977
+Energi Laut,15,dunia,0.0096
+Energi Laut,16,malaka,0.00936
+Energi Laut,17,bikin,0.00923
+Energi Laut,18,beli,0.00903
+Energi Laut,19,tau,0.00878
+Energi Laut,20,kerja,0.00854
+Energi Nuklir,1,rakyat,0.01697
+Energi Nuklir,2,indonesia,0.01667
+Energi Nuklir,3,negara,0.01516
+Energi Nuklir,4,pemerintah,0.01204
+Energi Nuklir,5,presiden,0.01176
+Energi Nuklir,6,ya,0.01172
+Energi Nuklir,7,mbg,0.01148
+Energi Nuklir,8,prabowo,0.01026
+Energi Nuklir,9,orang,0.0098
+Energi Nuklir,10,pajak,0.00975
+Energi Nuklir,11,kebijakan,0.00907
+Energi Nuklir,12,wfh,0.00858
+Energi Nuklir,13,kerja,0.00852
+Energi Nuklir,14,pejabat,0.00823
+Energi Nuklir,15,nuklir,0.00783
+Energi Nuklir,16,harga,0.00764
+Energi Nuklir,17,sawit,0.00639
+Energi Nuklir,18,korupsi,0.00598
+Energi Nuklir,19,pemimpin,0.0057
+Energi Nuklir,20,biar,0.00561
+Energi Surya,1,surya,0.02437
+Energi Surya,2,plts,0.02095
+Energi Surya,3,ya,0.02049
+Energi Surya,4,energi,0.02011
+Energi Surya,5,listrik,0.01945
+Energi Surya,6,indonesia,0.01929
+Energi Surya,7,panel,0.01835
+Energi Surya,8,tenaga,0.0136
+Energi Surya,9,pln,0.01339
+Energi Surya,10,harga,0.01219
+Energi Surya,11,panel surya,0.01205
+Energi Surya,12,lampu,0.01176
+Energi Surya,13,mas,0.01158
+Energi Surya,14,tenaga surya,0.01095
+Energi Surya,15,beli,0.01064
+Energi Surya,16,watt,0.00979
+Energi Surya,17,negara,0.00956
+Energi Surya,18,jam,0.00936
+Energi Surya,19,brp,0.00899
+Energi Surya,20,pakai,0.00895
+PSEL,1,sampah,0.05979
+PSEL,2,psel,0.02485
+PSEL,3,indonesia,0.02072
+PSEL,4,proyek,0.01689
+PSEL,5,bali,0.01635
+PSEL,6,pemerintah,0.0158
+PSEL,7,listrik,0.01466
+PSEL,8,energi,0.01443
+PSEL,9,ya,0.01392
+PSEL,10,kota,0.01272
+PSEL,11,semoga,0.01256
+PSEL,12,warga,0.0123
+PSEL,13,masyarakat,0.01126
+PSEL,14,pembangunan,0.01105
+PSEL,15,gubernur,0.01056
+PSEL,16,jakarta,0.01041
+PSEL,17,daerah,0.01038
+PSEL,18,pengolahan,0.01015
+PSEL,19,kerja,0.00974
+PSEL,20,rakyat,0.00936
+Panas Bumi,1,panas,0.02949
+Panas Bumi,2,bumi,0.02773
+Panas Bumi,3,indonesia,0.02709
+Panas Bumi,4,panas bumi,0.02649
+Panas Bumi,5,energi,0.02551
+Panas Bumi,6,ya,0.01851
+Panas Bumi,7,listrik,0.01681
+Panas Bumi,8,proyek,0.01558
+Panas Bumi,9,israel,0.01498
+Panas Bumi,10,negara,0.01358
+Panas Bumi,11,kamojang,0.0133
+Panas Bumi,12,rakyat,0.01261
+Panas Bumi,13,geothermal,0.01248
+Panas Bumi,14,pge,0.0113
+Panas Bumi,15,pltp,0.01092
+Panas Bumi,16,masyarakat,0.01071
+Panas Bumi,17,kerja,0.0102
+Panas Bumi,18,air,0.00961
+Panas Bumi,19,perusahaan,0.0095
+Panas Bumi,20,prabowo,0.00943

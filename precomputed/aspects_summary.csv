@@ -1,0 +1,14 @@
+aspect,mention_count,Positif,Netral,Negatif,positive_pct,neutral_pct,negative_pct,negativity_rate
+manfaat_lingkungan_emisi,2259,1437,368,454,63.61,16.29,20.1,20.1
+kebijakan_regulasi,1939,910,370,659,46.93,19.08,33.99,33.99
+teknologi_pembangkit,1701,943,407,351,55.44,23.93,20.63,20.63
+efektivitas_operasional,979,777,116,86,79.37,11.85,8.78,8.78
+transisi_energi,960,798,92,70,83.12,9.58,7.29,7.29
+biaya_investasi_tarif,598,294,63,241,49.16,10.54,40.3,40.3
+pencemaran_kerusakan_lingkungan,552,223,53,276,40.4,9.6,50.0,50.0
+transparansi,442,73,9,360,16.52,2.04,81.45,81.45
+keandalan_listrik,182,127,15,40,69.78,8.24,21.98,21.98
+sosialisasi_edukasi,145,99,16,30,68.28,11.03,20.69,20.69
+konflik_penolakan_warga,135,22,9,104,16.3,6.67,77.04,77.04
+pembebasan_lahan,51,22,7,22,43.14,13.73,43.14,43.14
+penerimaan_warga,2,1,0,1,50.0,0.0,50.0,50.0
